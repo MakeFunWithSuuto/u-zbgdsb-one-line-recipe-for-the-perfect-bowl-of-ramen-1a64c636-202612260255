@@ -1,0 +1,16 @@
+{
+  "competition": "u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636",
+  "entrypoint": "main.ts",
+  "artifact": "/output/entry.txt",
+  "entry": "Simmer 2 cups chicken stock, ginger, and garlic 15 min, temper a raw egg yolk into shoyu-miso tare with hot broth until silky, add 90s alkaline noodles, and top with crisp pork, scallions, and nori.",
+  "chars": 198,
+  "bytes": 198,
+  "lines": 1,
+  "components": {
+    "broth": "2 cups chicken stock simmered 15 min with ginger and garlic",
+    "noodles": "90s alkaline noodles",
+    "tare": "shoyu-miso tare",
+    "toppings": "crisp pork, scallions, and nori",
+    "trick": "tempering a raw egg yolk directly into shoyu-miso tare with hot broth for an instant silky weeknight emulsion"
+  }
+}
