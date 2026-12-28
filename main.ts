@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const RECIPE =
-  "Simmer 500g wings, ginger in 700ml water 45 min; paint the bowl with 2 tbsp miso + 1 tsp mirin, torch till blistered black, flood with broth to melt the smoky crust; 120g ramen (90s), wings, egg.";
+  "Simmer 500g wings, kombu, ginger in 700ml water 45 min, plunge it in a French press packed with bonito, pour onto 2 tbsp soy, 1 tbsp mirin; add 90s ramen, wings, 6½-min egg, scallion.";
 
 function main(): void {
   const outputDir = process.env.OUTPUT_DIR || "/output";
