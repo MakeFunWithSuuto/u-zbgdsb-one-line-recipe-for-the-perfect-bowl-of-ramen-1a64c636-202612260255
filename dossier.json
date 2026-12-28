@@ -2,15 +2,15 @@
   "competition": "u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636",
   "entrypoint": "main.ts",
   "artifact": "/output/entry.txt",
-  "entry": "Simmer 2 cups chicken stock, ginger, and garlic 15 min, temper a raw egg yolk into shoyu-miso tare with hot broth until silky, add 90s alkaline noodles, and top with crisp pork, scallions, and nori.",
-  "chars": 198,
-  "bytes": 198,
+  "entry": "Simmer 500g wings, kombu, ginger in 700ml water 45 min, plunge it in a French press packed with bonito, pour onto 2 tbsp soy, 1 tbsp mirin; add 90s ramen, wings, 6½-min egg, scallion.",
+  "chars": 183,
+  "bytes": 184,
   "lines": 1,
   "components": {
-    "broth": "2 cups chicken stock simmered 15 min with ginger and garlic",
-    "noodles": "90s alkaline noodles",
-    "tare": "shoyu-miso tare",
-    "toppings": "crisp pork, scallions, and nori",
-    "trick": "tempering a raw egg yolk directly into shoyu-miso tare with hot broth for an instant silky weeknight emulsion"
+    "broth": "500g chicken wings, kombu and ginger simmered 45 min in 700ml water",
+    "noodles": "ramen boiled 90 seconds",
+    "tare": "2 tbsp soy sauce and 1 tbsp mirin in the bowl",
+    "toppings": "the simmered wings, a 6½-minute egg, scallion",
+    "trick": "plunging the hot broth through a French press packed with bonito flakes for a second, smoky dashi layer"
   }
 }
